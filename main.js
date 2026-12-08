@@ -5,7 +5,11 @@ const fine = matchMedia('(hover:hover) and (pointer:fine)').matches;
 
 /* ---------- İçerik ---------- */
 const P = [
-  { id:"hot-anomaly", title:"Hot Anomaly", kind:"Unreal Engine 5 · Oyun · Arayüz", thumb:"img/kapak-hot-anomaly.jpg", preview:"media/hot-anomaly.mp4", wide:true, badge:"Yeni",
+  { id:"cyber-wave", title:"Cyber Wave", kind:"3D motion graphics · Animasyon", thumb:"img/kapak-cyber-wave.jpg", preview:"media/cyber-wave.mp4", half:true, badge:"Yeni",
+    text:"\"3 Boyutlu Hareketli Grafikler\" başlığıyla açılan kısa bir motion graphic. Neon ızgaralı dairesel bir tünelin içinden ilerleyen kamera, süzülen çokgen parçalar ve sonda parlayan bir ışık noktası.",
+    meta:[["Tür","3D hareketli grafik, kısa animasyon"],["Süre","10 sn"],["İsim","Cyber Wave, Muhammet Furkan Yılmaz"]],
+    media:[{video:"media/cyber-wave.mp4",cap:"Cyber Wave",full:true}] },
+  { id:"hot-anomaly", title:"Hot Anomaly", kind:"Unreal Engine 5 · Oyun · Arayüz", thumb:"img/kapak-hot-anomaly.jpg", preview:"media/hot-anomaly.mp4", half:true, badge:"Yeni",
     text:"FUGI GAMES imzalı gece vardiyası oyunu. Metro peronunda bir sosisli standı işletiyoruz: sipariş alınıyor, sos ekleniyor, para üstü veriliyor ve vardiya boyunca tünelde beliren anomalilere dikkat ediliyor. Video; ana menü, kurallar, ayarlar ve duraklatma arayüzlerini ve oyun içi tünel görüntülerini gösteriyor.",
     meta:[["Program","Unreal Engine 5"],["Kapsam","Oyun içi görüntü, menü ve HUD arayüzleri"],["Stüdyo","FUGI GAMES"],["Tür","Oyun projesi"]],
     media:[{video:"media/hot-anomaly.mp4",cap:"Oyun içi kayıt: arayüz ve tünel sahnesi (ilk 2 dakika)",full:true}] },
