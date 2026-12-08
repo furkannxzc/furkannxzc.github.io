@@ -12,7 +12,7 @@ const P = [
   { id:"hot-anomaly", title:"Hot Anomaly", kind:"Unreal Engine 5 · Oyun · Arayüz", thumb:"img/kapak-hot-anomaly.jpg", preview:"media/hot-anomaly.mp4", half:true, badge:"Yeni",
     text:"FUGI GAMES imzalı gece vardiyası oyunu. Metro peronunda bir sosisli standı işletiyoruz: sipariş alınıyor, sos ekleniyor, para üstü veriliyor ve vardiya boyunca tünelde beliren anomalilere dikkat ediliyor. Video; ana menü, kurallar, ayarlar ve duraklatma arayüzlerini ve oyun içi tünel görüntülerini gösteriyor.",
     meta:[["Program","Unreal Engine 5"],["Kapsam","Oyun içi görüntü, menü ve HUD arayüzleri"],["Stüdyo","FUGI GAMES"],["Tür","Oyun projesi"]],
-    media:[{video:"media/hot-anomaly.mp4",cap:"Oyun içi kayıt: arayüz ve tünel sahnesi (ilk 2 dakika)",full:true}] },
+    media:[{video:"media/hot-anomaly.mp4",cap:"Oyun içi kayıt: arayüz ve tünel sahnesi",full:true}] },
   { id:"kayalik-arazi", title:"Kayalık Arazi", kind:"Unreal Engine · Ortam · Karakter", thumb:"img/kapak-kayalik.jpg", preview:"media/kayalik-arazi.mp4", badge:"Yeni",
     text:"Deniz kıyısında, çam ve ağaçlarla kaplı kayalık bir arazi. Karakter tepelerde koşuyor ve dik kaya yüzeylerine tırmanıyor. Arazi, taş malzemeleri, bitki örtüsü ve gökyüzü ışığı Unreal Engine'de kuruldu.",
     meta:[["Program","Unreal Engine"],["Kapsam","Arazi, kaya malzemeleri, bitki örtüsü, ışık, karakter hareketi"],["Tür","Ders projesi"]],
@@ -90,7 +90,7 @@ function draw(){
    <div class="p-head"><div><div class="eyebrow">${p.kind}</div><h1>${p.title}</h1></div>
    <div><p>${p.text}</p><dl class="p-meta">${p.meta.map(([k,v])=>`<dt>${k}</dt><dd>${v}</dd>`).join('')}</dl>${p.note?`<div class="note">${p.note}</div>`:''}</div></div>
    <div class="media${p.posts?' posts':''}">${p.media.map(m=>`<figure class="reveal ${m.full?'full':''}">${m.video
-     ?`<video src="${m.video}" controls muted loop playsinline preload="metadata"></video>`
+     ?`<video src="${m.video}" controls loop playsinline preload="metadata"></video>`
      :`<button type="button" data-src="${m.img}" aria-label="${m.cap||p.title} görselini büyüt"><img src="${m.img}" alt="${m.cap||p.title}" loading="lazy"></button>`}${m.cap?`<figcaption>${m.cap}</figcaption>`:''}</figure>`).join('')}</div>
    <div class="next"><a href="#isler"><span class="k">Geri</span><span class="t">Tüm işler</span></a>
    <a href="#${n.id}" style="text-align:right"><span class="k">Sonraki iş</span><span class="t">${n.title} →</span></a></div>`;
