@@ -179,3 +179,8 @@ dialog .close{position:fixed;top:16px;right:20px;background:var(--surface);color
   .reveal{opacity:1;transform:none}
   .hero h1 .w{transform:none}
 }
+
+/* geçici: sunum düğmesi */
+nav a.nav-sunum{border:1px solid var(--line);border-radius:999px;padding:7px 14px;color:var(--text)}
+nav a.nav-sunum:hover{border-color:var(--accent);color:var(--accent)}
+@media (max-width:420px){header.top nav{gap:2px}header.top nav a{padding-left:7px;padding-right:7px;font-size:14px}header.top nav a.nav-sunum{padding:6px 11px}}
